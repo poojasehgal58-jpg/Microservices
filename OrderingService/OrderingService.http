@@ -1,0 +1,24 @@
+﻿@OrderingService_HostAddress = https://localhost:44313
+
+GET {{OrderingService_HostAddress}}/api/customers
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+ "aid":1,
+ "tid":2
+}
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  //Order
+}
+
+###
